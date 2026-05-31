@@ -12,7 +12,6 @@ public class PatientService(MasterContext db) : IPatientService
     {
         var query = db.Patients.AsQueryable();
 
-        // Obsługa opcjonalnego parametru search
         if (!string.IsNullOrWhiteSpace(search))
         {
             var searchTerm = $"%{search}%";
